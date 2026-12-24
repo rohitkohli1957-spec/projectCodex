@@ -43,3 +43,10 @@ projectCodex/
     ├── index.css
     └── main.jsx
 ```
+
+## Contribution workflow
+
+- Make changes on a dedicated feature branch; do not commit directly to `main`.
+- Open a pull request targeting `main` for every proposed change.
+- Run the build and browser tests before requesting review.
+- Merge only after the repository owner has reviewed and approved the pull request.
