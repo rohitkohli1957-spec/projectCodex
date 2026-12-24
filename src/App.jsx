@@ -16,7 +16,7 @@ function App() {
 
       <section className="hero" aria-labelledby="hero-title">
         <div className="eyebrow"><span /> YOUR FIRST REACT APP</div>
-        <h1 id="hero-title">Hello, <span>World!</span> 👋</h1>
+        <h1 id="hero-title">Hello,Dear <span>World!</span> 👋</h1>
         <p className="subtitle">
           Welcome to your first React application. A small start with plenty of room to build.
         </p>
