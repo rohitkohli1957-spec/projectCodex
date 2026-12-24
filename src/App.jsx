@@ -9,7 +9,7 @@ function App() {
       <header className="topbar">
         <a className="brand" href="/" aria-label="React Hello World home">
           <span className="brand-mark" aria-hidden="true">⚛</span>
-          <span>React Starter</span>
+          <span>React Starter camp</span>
         </a>
         <span className="status"><span className="status-dot" /> Running locally</span>
       </header>
